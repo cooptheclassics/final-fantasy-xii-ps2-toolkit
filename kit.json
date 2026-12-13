@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "final-fantasy-xii-ps2-toolkit",
+  "name": "Final Fantasy XII Co-op Kit",
+  "system": "PlayStation 2",
+  "edition": "USA v1.0",
+  "mode": "2-4 players command party members",
+  "requirements": "Final Fantasy XII USA v1.0 ROM, PlayStation 2 emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/final-fantasy-xii-ps2-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
